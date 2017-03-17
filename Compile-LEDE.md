@@ -112,7 +112,14 @@ git pull
 
 run make menuconfig and set "Target System", "Subtarget", "Target Profile";
 ```bash
-cp diffconfig .config # write changes to .config
+echo CONFIG_TARGET_ramips=y >> .config 
+echo CONFIG_TARGET_ramips_mt7620=y >> .config
+
+```
+
+```bash
+cp diffconfig .config # write changes to .config from diffconfig
+
 make defconfig # expand to full config
 make menuconfig
 make prereq

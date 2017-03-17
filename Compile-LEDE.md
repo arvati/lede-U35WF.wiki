@@ -114,10 +114,10 @@ run make menuconfig and set "Target System", "Subtarget", "Target Profile";
 ```bash
 echo CONFIG_TARGET_ramips=y >> .config 
 echo CONFIG_TARGET_ramips_mt7620=y >> .config
-
 ```
 
 ```bash
+wget -O diffconfig https://downloads.lede-project.org/releases/17.01.0/targets/ramips/mt7620/config.seed
 cp diffconfig .config # write changes to .config from diffconfig
 
 make defconfig # expand to full config

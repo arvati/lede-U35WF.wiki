@@ -122,6 +122,7 @@ cp diffconfig .config # write changes to .config from diffconfig
 
 make defconfig # expand to full config
 make menuconfig
+make download
 make prereq
 ```
 run make defconfig;

@@ -94,9 +94,9 @@ mkdir ~/trunk; cd ~/trunk
 git clone -b master --single-branch https://github.com/arvati/lede-U35WF.git
 cd ~/
 # to update again from repo use this command
-cd ~/reboot/openwrt-U35WF
+cd ~/reboot/lede-U35WF
 git pull
-cd ~/trunk/openwrt-U35WF
+cd ~/trunk/lede-U35WF
 git pull
 ```
 

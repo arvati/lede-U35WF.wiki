@@ -140,4 +140,5 @@ git push
 ```
 
 ### Reference ###
-https://lede-project.org/docs/guide-developer/use-buildsystem
+* https://lede-project.org/docs/guide-developer/use-buildsystem
+* You must select a target before "make defconfig" = https://forum.openwrt.org/viewtopic.php?pid=140470#p140470

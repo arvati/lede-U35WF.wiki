@@ -300,3 +300,6 @@ config led 'led_eth'
 	option mode 'link tx rx'
 	option dev 'eth'
 ```
+
+# cat /etc/config/fstab
+```

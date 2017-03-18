@@ -302,4 +302,17 @@ config led 'led_eth'
 ```
 
 # cat /etc/config/fstab
+```bash
+config 'global'
+	option	anon_swap	'0'
+	option	anon_mount	'0'
+	option	auto_swap	'1'
+	option	auto_mount	'1'
+	option	delay_root	'5'
+	option	check_fs	'0'
+
+config 'mount'
+	option	target	'/mnt/sda'
+	option	uuid	'1f2d9fdc-c0f9-46fe-ad34-cc25278648b2'
+	option	enabled	'0'
 ```

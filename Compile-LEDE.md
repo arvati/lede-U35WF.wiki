@@ -136,6 +136,7 @@ run make V=s (build LEDE with console logging, you will look where build failed.
 ```bash
 make dirclean
 unset SED
+export FORCE_UNSAFE_CONFIGURE=1
 make -j 2 V=s 2>&1 | tee build.log | grep -i error
 ```
 

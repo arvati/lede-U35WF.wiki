@@ -1,3 +1,7 @@
+upgraded version at = https://github.com/vanaware/openwrt/releases/tag/v17.01.4-u35wf-v1
+
+This release is just for historical purposes
+
 The goal is create a firmware to install LEDE to Blueendless Kimax U35WF device.
 
 References:
